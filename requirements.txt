@@ -1,0 +1,8 @@
+# Core requirement
+pynput==1.7.6
+psutil==5.9.5
+
+# Platform-specific dependencies
+pywin32>=311; sys_platform == "win32"
+pyobjc-framework-ApplicationServices>=8.2; sys_platform == "darwin"
+pyobjc-framework-Quartz>=8.2; sys_platform == "darwin"
